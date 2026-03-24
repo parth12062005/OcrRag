@@ -1,0 +1,17 @@
+opencv-python-headless
+numpy
+Pillow
+transformers
+torch
+torchvision
+
+langchain
+langchain-text-splitters
+langchain-groq
+langchain-chroma
+langchain-huggingface
+
+chromadb
+sentence-transformers
+requests
+python-dotenv
